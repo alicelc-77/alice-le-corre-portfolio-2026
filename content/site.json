@@ -1,0 +1,868 @@
+{
+  "settings": {
+    "name": "Alice Le Corre",
+    "role": "Senior UX/UI Designer",
+    "wordmark": "content/images/site/wordmark.svg",
+    "siteTitle": "Alice Le Corre — Senior UX/UI Designer",
+    "metaDescription": "Senior UX/UI designer in Berlin. I design tools that help people move from intent to action: onboarding, activation and experimentation for mobile products.",
+    "location": "Berlin",
+    "timezone": "Europe/Berlin",
+    "availability": {
+      "show": true,
+      "text": "Available for new roles, Berlin or remote"
+    },
+    "email": "le.corre.alice@gmail.com",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/alicelecorre/"
+      },
+      {
+        "label": "Behance",
+        "url": "https://www.behance.net/alicelecorre"
+      }
+    ],
+    "previously": [
+      {
+        "name": "Fryd",
+        "url": "https://fryd.app"
+      },
+      {
+        "name": "CozyUp",
+        "url": "https://cozyup.com"
+      },
+      {
+        "name": "Formlabs",
+        "url": "https://formlabs.com"
+      }
+    ],
+    "contactText": "Open to senior product design roles. Let’s talk."
+  },
+  "home": {
+    "lead": "I design tools that help people move from intent to action,",
+    "rest": "turning ideas into practical, manageable and repeatable habits.",
+    "workTitle": "Selected work",
+    "hero": {
+      "show": true,
+      "title": "Senior UX/UI Designer",
+      "word": "content/images/site/portfolio-word.webp",
+      "wordAlt": "Portfolio",
+      "cta": "View my work",
+      "year": ""
+    },
+    "workingOn": {
+      "show": true,
+      "title": "Working on",
+      "intro": "",
+      "items": [
+        {
+          "title": "Very Good Friends",
+          "note": "An e-shop for a clothing brand, built around 3D and animation.",
+          "status": "Shipped",
+          "progress": 100,
+          "link": "https://verygoodfriends.xyz",
+          "cover": "content/images/working-on/very-good-friends.jpg",
+          "coverAlt": "Very Good Friends e-shop with a 3D avatar trying on clothes",
+          "page": "very-good-friends"
+        },
+        {
+          "title": "Cook Book",
+          "note": "A recipe app. Finishing the recipe tiles, then it goes live.",
+          "status": "In progress",
+          "progress": 35,
+          "link": "",
+          "cover": "content/images/working-on/cook-book.jpg",
+          "coverAlt": "Cook Book app search screen on a lime green background"
+        }
+      ]
+    }
+  },
+  "about": {
+    "heading": "Hi, I’m Alice. A T-shaped UX/UI designer who builds products from zero, with experimentation at the core.",
+    "photo": "",
+    "body": "I work across the full product lifecycle, from early discovery and concept development to polished UI and developer handoff. I stay close to my products long enough to see what works, what doesn’t, and why.\n\nThat means shipping, measuring outcomes, seeing projects succeed or fail, and then iterating on real-world feedback rather than assumptions. A background in growth marketing means I design with a bias toward measurable outcomes, long-term usability, and clarity over complexity.\n\nFor the past 2.5 years I was the lead designer at **Fryd**, a mobile-first gardening app, where I owned onboarding and activation, ran 30+ A/B experiments and led the move to an AI-first product.",
+    "experience": [
+      {
+        "company": "Fryd",
+        "detail": "B2C Greentech",
+        "role": "Senior UX/UI Designer",
+        "start": "Apr 2024",
+        "end": "Aug 2026",
+        "description": "Lead designer for a mobile-first garden planning app. Owned the onboarding-to-activation journey through continuous A/B experimentation: onboarding completion +22%, first activation +33%, week-1 retention +41%. Led the garden companion and the conversational AI product from concept to beta."
+      },
+      {
+        "company": "CozyUp",
+        "detail": "B2B short-term rental SaaS",
+        "role": "UX/UI Designer, part-time",
+        "start": "Feb 2024",
+        "end": "Nov 2025",
+        "description": "First and only designer. Built the design foundation from zero (brand, design system, component library) and a multi-sided product suite: guest app, TV app, operator dashboard, partner platform. Designed Alvin, the AI agent that now handles guest requests for hosts. The platform doubled from 3,000 to 6,000 hosts during my time."
+      },
+      {
+        "company": "Formlabs",
+        "detail": "Desktop 3D printing",
+        "role": "Digital Marketing Specialist, EMEA",
+        "start": "Jul 2020",
+        "end": "Mar 2023",
+        "description": "Demand generation and lifecycle marketing. Owned the direct MQL goal and grew it by 20% in H2 2022. Ran email campaigns and A/B tests for 6 audience segments in 5 languages."
+      },
+      {
+        "company": "Qomon",
+        "detail": "",
+        "role": "Graphic Designer",
+        "start": "Nov 2018",
+        "end": "Aug 2019",
+        "description": "Brand campaigns that built pride in the product and brought in new leads and fundraising. Worked closely with creative and media agencies on content, campaigns and category creation."
+      }
+    ],
+    "education": [
+      {
+        "school": "CareerFoundry, Berlin",
+        "title": "UI Design, Branding and Animation",
+        "year": "2023"
+      },
+      {
+        "school": "INSEEC Sup de Pub, Paris",
+        "title": "MBA Marketing, CX and CRM",
+        "year": "2017"
+      }
+    ],
+    "skills": [
+      "Onboarding & activation design",
+      "A/B testing & experimentation",
+      "User research",
+      "Jobs-to-be-Done",
+      "Journey mapping",
+      "Design systems & tokens",
+      "Motion & interaction design",
+      "Gesture & haptic design",
+      "iOS HIG / Material 3",
+      "Responsive & adaptive layouts",
+      "AI workflows",
+      "Low/no-code prototyping"
+    ],
+    "tools": [
+      "Figma",
+      "Framer",
+      "ProtoPie",
+      "GrowthBook",
+      "Mixpanel",
+      "Hotjar / Clarity",
+      "Claude / ChatGPT",
+      "Notion",
+      "Miro",
+      "Adobe Suite"
+    ],
+    "languages": [
+      "French (native)",
+      "English (fluent)",
+      "Spanish (B2)",
+      "German (A2)"
+    ]
+  },
+  "testimonial": {
+    "show": true,
+    "text": "Honestly, few people have had a bigger impact on how we work than Alice. She pushed us to A/B test new features properly instead of going with our gut. She ran user research on her own initiative, before anyone asked, and she kept turning up with ideas for things we hadn’t thought of yet.",
+    "author": "Florian Haßler",
+    "role": "CEO and Head of Product, Fryd"
+  },
+  "caseStudies": [
+    {
+      "slug": "fryd-garden-companion",
+      "published": true,
+      "title": "Fryd Garden Companion",
+      "subtitle": "Turning a seasonal gardening app into a year-round garden companion",
+      "tags": [
+        "Mobile",
+        "AI",
+        "Growth"
+      ],
+      "cover": "content/images/fryd-garden-companion/cover.jpg",
+      "coverAlt": "Fryd home screen widgets and daily digest on iPhone",
+      "company": "Fryd",
+      "year": "2026",
+      "duration": "6 months, Jan – Jun 2026",
+      "role": "UX research, UX/UI design, experimentation strategy",
+      "team": "Florian Haßler (Product), Alice Le Corre (Lead design & UX research), Steffen Abel (Development)",
+      "summary": "A garden journal, an AI daily digest and smart to-dos that tell gardeners what to do next, every day of the year. +12% 7-day return rate and +23% daily active users year over year.",
+      "blocks": [
+        {
+          "type": "metrics",
+          "items": [
+            {
+              "value": "+12%",
+              "label": "7-day return rate, relative lift"
+            },
+            {
+              "value": "+23%",
+              "label": "Daily active users, year over year"
+            },
+            {
+              "value": "2nd",
+              "label": "Most converting paywall after onboarding"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Context",
+          "body": "Gardening is not a science, but it often feels like it. Rooted in gut feeling and intuition, despite many years of practice and experiments gardeners still feel like beginners.\n\nInterviews kept surfacing the same things: users want to feel confident in what they’re doing, and they want to document their experiments without learning the complex science. The real friction is deciding *what to do next*. Yet only 2% of our users used the “Care” tab containing to-dos, because they were generic, tied to in-season planting, and neither contextualised nor explained."
+        },
+        {
+          "type": "text",
+          "heading": "Challenge",
+          "body": "How do you define the most important thing to do right now, when there’s no single right answer? How do you help gardeners build confidence and up-skill without becoming experts?\n\nOn the business side, Fryd slowly lost 60% of its active users every winter. The product needed a “pull” feature: something strong enough to run ads on and attract new users even off-season."
+        },
+        {
+          "type": "image",
+          "src": "content/images/fryd-garden-companion/slide-07.jpg",
+          "alt": "Project timeline and tools across research, design, A/B testing and handoff",
+          "caption": "Six months from research to handoff, across two hemispheres and two seasons."
+        },
+        {
+          "type": "text",
+          "heading": "Approach",
+          "body": "I ran user interviews and onboarding A/B tests to understand what gardeners actually struggle with. The same pain kept surfacing: not knowing what to do next, and the stress of getting it wrong. Three needs came out of it:\n\n- **Effortless smart decisions** (20/20 users): automated guidance on planting, spacing, timing and rotation.\n- **Clear next actions and timing** (14/20 users): what to do and when, across overlapping tasks.\n- **Automatic garden memories** (12/20 users): a journal of what was planted where, to learn from past seasons."
+        },
+        {
+          "type": "image",
+          "src": "content/images/fryd-garden-companion/slide-09.jpg",
+          "alt": "User interview quotes",
+          "caption": "What gardeners told us."
+        },
+        {
+          "type": "image",
+          "src": "content/images/fryd-garden-companion/slide-10.jpg",
+          "alt": "Core concept: from manual to smart, creating a learning loop"
+        },
+        {
+          "type": "text",
+          "heading": "From manual to zero-decision",
+          "body": "Based on the research we set a new brand direction, *Never Grow Alone*, and I designed an action-led Fryd. Users don’t have to think about what to do next: they open Fryd and get guidance based on their very own garden. The interface shifts from a manual data-entry chore to an evolving companion that closes a learning loop: what did I do, what to do now, what to do next, and what went wrong."
+        },
+        {
+          "type": "image",
+          "src": "content/images/fryd-garden-companion/slide-11.jpg",
+          "alt": "Annotated before and after of the redesigned Care tab"
+        },
+        {
+          "type": "image",
+          "src": "content/images/fryd-garden-companion/slide-12.jpg",
+          "alt": "Garden Journal experiment: free entries and paywall"
+        },
+        {
+          "type": "text",
+          "heading": "Garden Journal",
+          "body": "Users had been asking for a journal and the market had no decent solution. It also revealed a retention opportunity: once users have two or more years of data, switching becomes costly.\n\nAt day 14 we saw 38% of users hit the journal paywall but only 7% converted. Demand was real, monetisation wasn’t proven yet. We re-launched the feature to all users with 3 free entries to boost activation, and 56% of users who created a first entry went on to create 3.5 entries per week."
+        },
+        {
+          "type": "image",
+          "src": "content/images/fryd-garden-companion/slide-13.jpg",
+          "alt": "Daily digest iterations"
+        },
+        {
+          "type": "text",
+          "heading": "Daily Digest",
+          "body": "First designs highlighted the single thing to do now as a to-do to tick off. Testing showed it was impossible: often inaccurate, and it would need one priority score across every species. The emotional job was broken.\n\nWe moved to short pieces of advice instead, contextualising priorities with real user input such as climate, experience and time, and generated to-dos from there."
+        },
+        {
+          "type": "image",
+          "src": "content/images/fryd-garden-companion/slide-14.jpg",
+          "alt": "Results: +12% 7-day return rate and +23% daily active users"
+        },
+        {
+          "type": "image",
+          "src": "content/images/fryd-garden-companion/slide-15.jpg",
+          "alt": "Fryd home screen widgets"
+        },
+        {
+          "type": "text",
+          "heading": "Outcome",
+          "body": "The Care tab became the most visited tab after Plan, the highest-traffic screen, and became the new home. Journal and Digest became the second most converting paywall after onboarding. While the season was ending, the trend indicated that users kept the habit.",
+          "highlight": true
+        }
+      ]
+    },
+    {
+      "slug": "fryd-ai-companion",
+      "published": true,
+      "title": "Simple Fryd",
+      "subtitle": "Moving from planning tool to confidence tool: Fryd as an AI conversation app",
+      "tags": [
+        "Mobile",
+        "AI",
+        "Conversational UX"
+      ],
+      "cover": "content/images/fryd-ai-companion/cover.jpg",
+      "coverAlt": "Aubergenius conversational search on iPhone",
+      "company": "Fryd",
+      "year": "2026",
+      "duration": "5 months, Jun – Oct 2026",
+      "role": "UX research, UX/UI design, experimentation strategy",
+      "team": "CEO as Head of Product, 2 software engineers, Alice Le Corre (Lead design)",
+      "summary": "An AI-first version of Fryd built around 4 core actions and a closed MCP on Fryd’s own gardening knowledge. From 5 tabs and 34 features to 4 tabs and 12. Launched in beta with 50+ users.",
+      "blocks": [
+        {
+          "type": "metrics",
+          "items": [
+            {
+              "value": "34 → 12",
+              "label": "Features, after absorbing and killing"
+            },
+            {
+              "value": "4",
+              "label": "Core actions the app is built around"
+            },
+            {
+              "value": "50+",
+              "label": "Beta users at launch"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Context",
+          "body": "What if we went even further in simplifying Fryd and automated every time-consuming, feature-heavy action? What if conversation replaced navigation?\n\nThat’s **Simple Fryd**: a conversational Fryd built on 4 core actions and 1 MCP that ties together all the gardening knowledge we’ve built over the years. I designed it, and it’s now in beta with 50+ users and growing."
+        },
+        {
+          "type": "text",
+          "heading": "Challenge",
+          "body": "How do you test such a hypothesis? What guarantees that AI input is trustworthy and valuable, and not generic slop? How do you remove and absorb features without risking users’ trust and losing product value?"
+        },
+        {
+          "type": "image",
+          "src": "content/images/fryd-ai-companion/slide-17.jpg",
+          "alt": "Timeline from discovery to beta, and the absorb / kill / promote feature audit"
+        },
+        {
+          "type": "text",
+          "heading": "Approach",
+          "body": "With a business shift towards revenue, the question became what users would actually pay for. Our tests pointed to guidance: the digest and journal had lifted trial starts. So we asked how to put guidance at the centre of the app and remove everything that diluted it.\n\nIn a “Marie Kondo” session we ran a GA4 analysis with Claude, mapping features against real usage, and sorted them: absorb, kill or promote. We landed on a light version of the app, action-focused and with a better hierarchy."
+        },
+        {
+          "type": "image",
+          "src": "content/images/fryd-ai-companion/slide-18.jpg",
+          "alt": "Old Fryd: 5 tabs and 34 features, sorted into absorb, kill or promote"
+        },
+        {
+          "type": "image",
+          "src": "content/images/fryd-ai-companion/slide-19.jpg",
+          "alt": "Simple Fryd: 4 tabs, 12 features and 4 core actions",
+          "caption": ""
+        },
+        {
+          "type": "text",
+          "heading": "No generic AI content",
+          "body": "The dev team engineered a closed MCP that crawls Fryd’s plant library, pests and diseases, and community posts, so we keep full control over what is generated. We kept the conversational style of Aubergenius, our guide, to a minimum: it is action-oriented and suggests next steps rather than generating lots of contradictory content that would lower trust. It also gave us control over token usage.\n\nMockups were drafted with Claude Design during exploration for speed and variation. A full design by AI was not an option at this point: it kept ignoring parts of our design system and inventing components and tokens."
+        },
+        {
+          "type": "image",
+          "src": "content/images/fryd-ai-companion/slide-20.jpg",
+          "alt": "Exploration mockups",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "content/images/fryd-ai-companion/slide-21.jpg",
+          "alt": "Version 1: conversation as the default mode"
+        },
+        {
+          "type": "text",
+          "heading": "Iterating on search",
+          "body": "In version 1, conversation was the default mode. Feedback: the drawer felt intrusive, like forcing a conversation instead of guiding, and search felt absorbed. Design decision: the drawer comes later, chatting with Aubergenius should feel intentional and shouldn’t fully replace smart search.\n\nIn version 2.2, AI is integrated within search results. When nothing matches, users are prompted to ask Aubergenius. Actions are no longer suggested; prompts are. A keyword search still leads to library results."
+        },
+        {
+          "type": "image",
+          "src": "content/images/fryd-ai-companion/slide-22.jpg",
+          "alt": "Version 2.2: AI integrated within search results",
+          "caption": ""
+        },
+        {
+          "type": "images",
+          "items": [
+            {
+              "src": "content/images/fryd-ai-companion/slide-23.jpg",
+              "alt": "From a quick question to the next step"
+            },
+            {
+              "src": "content/images/fryd-ai-companion/slide-24.jpg",
+              "alt": "Aubergenius suggests and automates"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "content/images/fryd-ai-companion/slide-25.jpg",
+          "alt": "A floating modular system around a single element",
+          "caption": ""
+        },
+        {
+          "type": "text",
+          "heading": "Testing",
+          "body": "A conversational product depends on live answers, which a clickable prototype can’t reproduce. So after designing in Figma we went straight to a build and gave beta users the real app through TestFlight: real behaviour from day one, at the cost of heavier iteration in development.\n\nUsers were recruited through email and in-app forms, plus hand-picked experienced gardeners, who tend to be sceptical and more tech-averse. I set a minimum of 50 users to launch, with continuous recruiting up to 150, a 2-week check-in and 1-month interviews."
+        },
+        {
+          "type": "image",
+          "src": "content/images/fryd-ai-companion/slide-27.jpg",
+          "alt": "Hypotheses: what success and failure look like"
+        },
+        {
+          "type": "text",
+          "heading": "Defining success",
+          "body": "Success means users stop thinking of the app as a place to manage gardening tasks, and start thinking of it as the first place they turn to when they’re unsure what to do next. The beta began as I left the company in August 2026, so I can’t speak to results, but I defined what success and failure look like and how the project would be analysed.",
+          "highlight": true
+        }
+      ]
+    },
+    {
+      "slug": "fryd-onboarding-experiments",
+      "published": true,
+      "title": "From Intuition to Evidence",
+      "subtitle": "Two years of onboarding experiments at Fryd",
+      "tags": [
+        "Mobile",
+        "Growth",
+        "Experimentation"
+      ],
+      "cover": "content/images/fryd-onboarding-experiments/cover.jpg",
+      "coverAlt": "Fryd onboarding screen: the biggest blocker to starting gardening is the fear of failure",
+      "company": "Fryd",
+      "year": "2024 – 2026",
+      "duration": "2.5 years, Apr 2024 – Aug 2026",
+      "role": "End-to-end, onboarding roadmap, experimentation strategy",
+      "team": "Florian Haßler (CEO & Head of Product), engineering team, external UX agency",
+      "summary": "30+ experiments and user tests that turned onboarding from a yearly redesign into a journey the team can measure. +19% purchase conversion, +40% hard activation, +25% D7 retention.",
+      "blocks": [
+        {
+          "type": "metrics",
+          "items": [
+            {
+              "value": "30+",
+              "label": "Experiments and user tests"
+            },
+            {
+              "value": "+19%",
+              "label": "Purchase conversion, pain-focused onboarding"
+            },
+            {
+              "value": "+25%",
+              "label": "D7 retention, new tutorial"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Context",
+          "body": "When I joined Fryd, onboarding was a big yearly redesign. Conversion was poorly understood and product decisions relied largely on gut feeling.\n\nI owned the onboarding experience end to end, from identifying opportunities and prioritising the roadmap to designing solutions, running experiments and evaluating results. Over two years I led a continuous optimisation process of 30+ experiments and user tests. I set up the analytics foundations to measure behaviour, introduced GrowthBook for A/B testing, and helped establish a systematic, evidence-based approach to product design."
+        },
+        {
+          "type": "text",
+          "heading": "Goals",
+          "body": "- Increase sign-up to trial conversion rate\n- Bring more users to the realisation moment"
+        },
+        {
+          "type": "quote",
+          "text": "Honestly, few people have had a bigger impact on how we work than Alice. She pushed us to A/B test new features properly instead of going with our gut.",
+          "author": "Florian Haßler",
+          "role": "CEO and Head of Product, Fryd"
+        },
+        {
+          "type": "image",
+          "src": "content/images/fryd-onboarding-experiments/slide-31.jpg",
+          "alt": "Process and tools from prioritisation to handoff"
+        },
+        {
+          "type": "image",
+          "src": "content/images/fryd-onboarding-experiments/slide-32.jpg",
+          "alt": "GrowthBook experiment log: 22 experiments, 59% win rate",
+          "caption": "Of 22 completed experiments, 13 won, 6 lost and 3 were inconclusive."
+        },
+        {
+          "type": "text",
+          "heading": "Experiment 1: Surfacing the pain",
+          "body": "**A/B/C test, 1 month, 7,600 users.** The existing onboarding asked about experience and setup but never addressed the frustrations that make gardening hard. I believed that explicitly acknowledging users’ pain points would make onboarding feel personally relevant and increase motivation to continue.\n\nVariant B added pain-point selection; variant C added emotional triggers, validation and desired outcomes before social proof and setup."
+        },
+        {
+          "type": "image",
+          "src": "content/images/fryd-onboarding-experiments/slide-34.jpg",
+          "alt": "Onboarding flows for control, surfacing the pain, and adding validation"
+        },
+        {
+          "type": "image",
+          "src": "content/images/fryd-onboarding-experiments/slide-35.jpg",
+          "alt": "Experiment 1 results"
+        },
+        {
+          "type": "text",
+          "heading": "Results",
+          "body": "Both variants slightly reduced onboarding and first plan completion, but improved payment starts. With a business goal towards revenue, variant C was the strongest choice: a significant lift in trials started (+15%). Since payment intent doesn’t guarantee a purchase, we built a cohort to track participants: 10.1% of users in variant C who saw the paywall completed a purchase within a week, a **19% relative lift**.",
+          "highlight": true
+        },
+        {
+          "type": "text",
+          "heading": "Experiment 2: Gamified tutorial",
+          "body": "**A/B test and usability tests, 2 months, 21,000 users.** Users who add more than two plants to their plan tend to stick around, but not enough reach that level. I redesigned the tutorial into three guided chapters with a character, contextual instructions and hands-on interactions, with advanced chapters unlocked only if the basics succeeded."
+        },
+        {
+          "type": "image",
+          "src": "content/images/fryd-onboarding-experiments/slide-37.jpg",
+          "alt": "Tutorial structure: control versus tested variant in two phases"
+        },
+        {
+          "type": "metrics",
+          "items": [
+            {
+              "value": "+9.7%",
+              "label": "Realisation moment (5+ core actions)"
+            },
+            {
+              "value": "+40%",
+              "label": "Hard activation (20+ core actions)"
+            },
+            {
+              "value": "+27.8%",
+              "label": "D30 return"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "content/images/fryd-onboarding-experiments/slide-40.jpg",
+          "alt": "Learnings"
+        },
+        {
+          "type": "text",
+          "heading": "Learnings",
+          "body": "**A short onboarding, yes, but…** Over the years we doubled the number of onboarding screens to convert only users who understood what Fryd stands for, and to filter out those it isn’t for. Users who stay through a longer onboarding are the most likely to pay.\n\n**We are not selling gardening.** We sell a companion and a community that reduce stress and bring users what is therapeutic for them. Users convert for organisation and meaning (family, food, a plan that sticks), not for plant rescue.\n\n**It’s okay to be selective.** For years we designed for gardening experts. Now we know newcomers convert best: they are our audience."
+        }
+      ]
+    },
+    {
+      "slug": "fryd-garden-planner",
+      "published": true,
+      "title": "Fryd Garden Planner",
+      "subtitle": "Turning a cluttered, click-heavy plan screen into a practical interface",
+      "tags": [
+        "Mobile",
+        "Desktop",
+        "Design System"
+      ],
+      "cover": "content/images/fryd-garden-planner/cover.jpg",
+      "coverAlt": "Four Fryd garden planner screens on iPhone",
+      "company": "Fryd",
+      "year": "2025",
+      "duration": "",
+      "role": "Project lead, end to end",
+      "team": "",
+      "summary": "A standardised toolbar and bottom-sheet system across every breakpoint. 25% less time to fill a planting plan and 12% more new users reaching the magic moment.",
+      "blocks": [
+        {
+          "type": "metrics",
+          "items": [
+            {
+              "value": "−25%",
+              "label": "Time to fill a planting plan"
+            },
+            {
+              "value": "+12%",
+              "label": "New users reaching the magic moment"
+            },
+            {
+              "value": "1",
+              "label": "Component system for every device"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "content/images/fryd-garden-planner/slide-42.jpg",
+          "alt": "Before: the old plan screen and its UX issues"
+        },
+        {
+          "type": "text",
+          "heading": "Challenge",
+          "body": "I led a user sentiment analysis for Fryd for 2026. It showed a product with a high value proposition but low utilisation quality. The consensus: Fryd was “visually beautiful but functionally fragile”. Some users found the app hard to navigate and unintuitive for simple tasks.\n\n- **Cognitive load.** “Thousand options, but it’s unclear how to operate any of them… for the simplest things you need what feels like 100 steps.”\n- **Broken workflows.** Users couldn’t find how to add a plant, corroborated by rage taps and dead clicks, sometimes leading to abandonment."
+        },
+        {
+          "type": "text",
+          "heading": "Approach",
+          "body": "I targeted the confusion behind the usability issues by layering information and surfacing the most-used actions first. I pulled usability tests, app store data, interviews and community insights into one priority set of actions: add a plant in one tap; resize, duplicate or delete a bed; auto-fill a bed; update a plant’s status; find companion plants.\n\nI applied progressive disclosure through a bottom-sheet system. Every sheet in Plan follows the same three sizes (S, M, L), so primary actions are always visible and secondary ones follow a consistent hierarchy across devices."
+        },
+        {
+          "type": "image",
+          "src": "content/images/fryd-garden-planner/slide-43.jpg",
+          "alt": "Approach: priority actions and the bottom sheet system"
+        },
+        {
+          "type": "image",
+          "src": "content/images/fryd-garden-planner/slide-44.jpg",
+          "alt": "The new plan screens"
+        },
+        {
+          "type": "text",
+          "heading": "One system, every breakpoint",
+          "body": "I closed the feature gap between mobile and desktop by standardising all modals and toolbars across breakpoints, so a single change ships everywhere and development is faster."
+        },
+        {
+          "type": "images",
+          "items": [
+            {
+              "src": "content/images/fryd-garden-planner/slide-45.jpg",
+              "alt": "Plant sheet at S, M, L and XL"
+            },
+            {
+              "src": "content/images/fryd-garden-planner/slide-46.jpg",
+              "alt": "Desktop planner with the same panel"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "content/images/fryd-garden-planner/slide-47.jpg",
+          "alt": "Results and secondary screens"
+        },
+        {
+          "type": "text",
+          "heading": "Results & impact",
+          "body": "The new toolbar eliminated most rage clicks and dead taps in Plan. Task efficiency improved, with a 25% reduction in the time required to fill a planting plan. Product value surfaced more clearly, guiding more users toward activation (+12% reaching the magic moment).\n\nAs a bonus, exposure to the Super Fryd paywall increased and conversions went up, thanks to the Auto-Fill feature being more visible in the toolbar. Following the positive results, I rolled it out across the rest of the app for every device.",
+          "highlight": true
+        }
+      ]
+    },
+    {
+      "title": "Very Good Friends",
+      "slug": "very-good-friends",
+      "published": true,
+      "listed": false,
+      "subtitle": "An e-shop for a clothing brand, built around a 3D avatar you can dress up.",
+      "tags": [
+        "Side project",
+        "3D",
+        "E-commerce"
+      ],
+      "company": "",
+      "year": "2026",
+      "duration": "",
+      "role": "Design and build",
+      "cover": "content/images/very-good-friends/tryon-kay.webp",
+      "coverAlt": "Very Good Friends shop: a 3D avatar in a black tee next to a rail of clothes",
+      "summary": "Instead of a product grid, you shop by trying clothes on a 3D avatar. Pick a piece from the rail, turn the avatar around, switch to night mode, then add to bag. The interface borrows from early-2000s desktops: folders, a Nokia for the newsletter, chat bubbles.\n\nThe full case study is coming. In the meantime, here's a look at the shop.",
+      "blocks": [
+        {
+          "type": "gallery",
+          "title": "Gallery",
+          "layout": "grid",
+          "caption": "",
+          "items": [
+            {
+              "src": "content/images/very-good-friends/try-on.mp4",
+              "alt": "Screen recording: switching outfits on the 3D avatar",
+              "caption": "Trying pieces on the avatar",
+              "wide": true
+            },
+            {
+              "src": "content/images/very-good-friends/tryon-pink-tee.webp",
+              "alt": "Avatar in a pink tee and jeans",
+              "caption": "Pink tee"
+            },
+            {
+              "src": "content/images/very-good-friends/tryon-longsleeve.webp",
+              "alt": "Avatar in a black long sleeve",
+              "caption": "Long sleeve"
+            },
+            {
+              "src": "content/images/very-good-friends/tryon-tank.webp",
+              "alt": "Avatar in a brown tank top and cargo shorts",
+              "caption": "Tank top"
+            },
+            {
+              "src": "content/images/very-good-friends/turnaround.webp",
+              "alt": "Avatar turned to the side",
+              "caption": "Turn the avatar around"
+            },
+            {
+              "src": "content/images/very-good-friends/night-mode.webp",
+              "alt": "Night mode with headlights and taxis in the background",
+              "caption": "Night mode",
+              "wide": true
+            },
+            {
+              "src": "content/images/very-good-friends/product-logos.webp",
+              "alt": "Nine star-shaped product logos",
+              "caption": "A logo for every piece",
+              "wide": true
+            },
+            {
+              "src": "content/images/very-good-friends/nokia-newsletter.webp",
+              "alt": "A Nokia phone used as the newsletter form",
+              "caption": "Newsletter, typed on a Nokia"
+            },
+            {
+              "src": "content/images/very-good-friends/bag.webp",
+              "alt": "Handbag icon used as the shopping bag",
+              "caption": "The bag"
+            },
+            {
+              "src": "content/images/very-good-friends/sascha.webp",
+              "alt": "Second avatar, Sascha, in a tank top",
+              "caption": "Two avatars to choose from"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Visit",
+          "body": "The shop is live at [verygoodfriends.xyz](https://verygoodfriends.xyz). It works best on a computer, or a phone held sideways."
+        }
+      ]
+    }
+  ],
+  "legal": {
+    "imprint": "**Alice Le Corre**\nBerlin, Germany\n\nEmail: le.corre.alice@gmail.com\n\n*Add your full postal address here before publishing. German law (§ 5 DDG) requires it for websites that are not purely private.*",
+    "privacy": "This website does not use cookies, analytics or tracking. Fonts are hosted on this website, so no data is sent to third parties when you visit.\n\nThe hosting provider may store standard server logs (such as IP address and time of access) for security purposes.\n\nIf you contact me by email, I use your details only to reply to you."
+  },
+  "documents": [
+    {
+      "label": "CV",
+      "file": "content/files/Alice-Le-Corre-CV.pdf",
+      "thumb": "content/images/site/cv-thumb.jpg",
+      "updated": ""
+    },
+    {
+      "label": "Portfolio",
+      "file": "content/files/Alice-Le-Corre-Portfolio.pdf",
+      "thumb": "content/images/site/portfolio-thumb.jpg",
+      "updated": ""
+    }
+  ],
+  "companies": [
+    {
+      "name": "Fryd",
+      "years": "2024–2026",
+      "url": "https://fryd.app",
+      "intro": "For the past 2.5+ years I worked at Fryd, helping real-world gardeners plan their next harvest.",
+      "about": "Fryd is a mobile-first gardening app that helps people plan and manage their vegetable gardens and connects them with an active community of gardeners.\n\nGardening means constantly deciding what to grow, where to grow it, when to plant it and what to do next. Fryd’s audience is new gardeners trying to figure out what they are doing without getting discouraged by the learning curve, and experts who hold precious, unwritten knowledge.",
+      "team": [
+        {
+          "role": "Product",
+          "name": "Florian Haßler"
+        },
+        {
+          "role": "Lead Designer & UX Research",
+          "name": "Alice Le Corre"
+        },
+        {
+          "role": "Dev",
+          "name": "Steffen Abel"
+        }
+      ],
+      "illustration": "content/images/companies/fryd-illustration.jpg",
+      "illustrationAlt": "Fryd logo with the app’s vegetable characters and the years 2024 to 2026",
+      "slug": "fryd",
+      "impactIntro": "Over 2.5 years I turned onboarding into a measured, experiment-driven journey and helped move Fryd from freemium to paid.",
+      "impact": [
+        {
+          "value": "+22%",
+          "label": "Onboarding completion, from continuous A/B testing",
+          "case": ""
+        },
+        {
+          "value": "+33%",
+          "label": "First activation",
+          "case": ""
+        },
+        {
+          "value": "+41%",
+          "label": "Week-1 retention",
+          "case": ""
+        },
+        {
+          "value": "+65%",
+          "label": "Paywall starts after the move from freemium to paid",
+          "case": ""
+        },
+        {
+          "value": "+19%",
+          "label": "Purchase conversion with pain-focused onboarding",
+          "case": "fryd-onboarding-experiments"
+        },
+        {
+          "value": "+23%",
+          "label": "Daily active users, year over year",
+          "case": "fryd-garden-companion"
+        },
+        {
+          "value": "−25%",
+          "label": "Time to fill a planting plan",
+          "case": "fryd-garden-planner"
+        },
+        {
+          "value": "30+",
+          "label": "Experiments and user tests run",
+          "case": "fryd-onboarding-experiments"
+        },
+        {
+          "value": "34 → 12",
+          "label": "Features in the AI-first rebuild",
+          "case": "fryd-ai-companion"
+        }
+      ]
+    },
+    {
+      "name": "CozyUp",
+      "slug": "cozyup",
+      "url": "https://cozyup.com",
+      "intro": "AI guest management for short-term rental hosts. I designed Alvin, the agent that looks after guests on the host’s behalf.",
+      "about": "CozyUp is a B2B SaaS for short-term rental hosts and property managers. Its main product today is Alvin, an AI agent that works like a member of the host’s team: it connects to the property management system, smart locks and house rules, solves routine guest issues on its own, asks the host before anything costly, and offers extras like early check-in.\n\nBefore Alvin, CozyUp’s tools helped hosts welcome guests and share everything they need during their stay: a guest app, a TV app and a partner platform.",
+      "team": [],
+      "illustration": "",
+      "illustrationAlt": "",
+      "impactIntro": "As the first and only designer, I built CozyUp’s design from zero, up to Alvin, its AI agent, while the platform doubled its hosts.",
+      "impact": [
+        {
+          "value": "2×",
+          "label": "Hosts on the platform during my time, from 3,000 to 6,000",
+          "case": ""
+        },
+        {
+          "value": "7",
+          "label": "Products designed: Alvin the AI agent, guest app, TV app, operator dashboard, host settings, partner platform and a white-label tool",
+          "case": ""
+        },
+        {
+          "value": "0 → 1",
+          "label": "Brand, design system and component library",
+          "case": ""
+        }
+      ]
+    },
+    {
+      "name": "Formlabs",
+      "slug": "formlabs",
+      "url": "https://formlabs.com",
+      "intro": "Desktop 3D printing, from engineering prototypes to dental and jewelry production.",
+      "about": "Formlabs makes professional desktop 3D printers, materials and software. I worked in digital marketing for the EMEA region.",
+      "team": [],
+      "illustration": "",
+      "illustrationAlt": "",
+      "impactIntro": "Growth marketing taught me to design for measurable outcomes.",
+      "impact": [
+        {
+          "value": "+20%",
+          "label": "Direct MQLs in H2 2022, a goal I owned",
+          "case": ""
+        },
+        {
+          "value": "6",
+          "label": "Audience segments in lifecycle email campaigns and A/B tests",
+          "case": ""
+        },
+        {
+          "value": "5",
+          "label": "Languages across EMEA",
+          "case": ""
+        }
+      ]
+    }
+  ]
+}

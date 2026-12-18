@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Admin — Portfolio</title>
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<div class="app" id="app">
+  <aside class="side" id="side">
+    <div class="side-brand">
+      <span class="side-logo">a</span>
+      <div><b>Portfolio admin</b><a href="../" target="_blank" rel="noopener">View site ↗</a></div>
+    </div>
+    <nav class="side-nav" id="nav"></nav>
+    <div class="side-foot" id="conn"></div>
+  </aside>
+  <main class="main">
+    <header class="bar">
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Menu">☰</button>
+      <h1 id="title">Loading…</h1>
+      <div class="bar-actions">
+        <span class="status" id="status"></span>
+        <button class="btn ghost" id="previewBtn" type="button">Preview</button>
+        <button class="btn primary" id="publishBtn" type="button" disabled>Publish</button>
+      </div>
+    </header>
+    <div class="workspace">
+      <section class="editor" id="editor"></section>
+      <section class="preview" id="preview" aria-label="Live preview">
+        <div class="preview-bar">
+          <span>Live preview</span>
+          <div class="seg" role="group" aria-label="Preview size">
+            <button type="button" data-device="desktop" aria-pressed="true">Desktop</button>
+            <button type="button" data-device="mobile" aria-pressed="false">Mobile</button>
+          </div>
+          <button class="icon-btn close-preview" id="closePreview" type="button" aria-label="Close preview">×</button>
+        </div>
+        <div class="preview-stage" id="stage"><iframe id="frame" title="Preview"></iframe></div>
+      </section>
+    </div>
+  </main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="admin.js"></script>
+</body>
+</html>
